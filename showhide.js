@@ -9,3 +9,5 @@
             var selectedContent = document.querySelector('.section-content[data-step="' + step + '"]');
             selectedContent.classList.add('active');
         }
+
+        
